@@ -1,0 +1,91 @@
+body {
+  background-color: #5a8cbf;
+}
+
+.container {
+  max-width: 100%;
+  padding: 0;
+}
+
+.navbar {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.card {
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  background: linear-gradient(90deg, #c2c7cb 60%, #457ec0 100%);
+  padding: 2em;
+}
+
+.btn,
+.badge {
+  font-weight: 600;
+  border-radius: 8px;
+  letter-spacing: 0.5px;
+}
+
+.badge {
+  font-size: 1rem;
+  box-shadow: 0 2px 8px #0001;
+}
+
+.bg-gradient {
+  background: linear-gradient(90deg, #007bff 0%, #00c6ff 100%) !important;
+  color: #371f88;
+  text-shadow: 1px 1px 8px #0002;
+}
+
+.navbar-brand {
+  color: #2bc169 !important;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-shadow: 1px 1px 8px #0002;
+}
+
+.nav-link {
+  color: #8fb319 !important;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-shadow: 1px 1px 8px #0002;
+}
+
+.card-title,
+.form-label {
+  color: #222 !important;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.card-title {
+  font-size: 1.35rem;
+  background: linear-gradient(90deg, #007bff 40%, #fd7e14 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card-text {
+  color: #fefefe !important;
+}
+
+.list-group-item {
+  font-size: 1.1rem;
+}
+
+.read-the-docs {
+  color: #fefbf3;
+}
+
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
